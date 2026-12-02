@@ -10,5 +10,5 @@ Proje talimatları (Claude, Codex, Gemini ve kişiler için ortak). Ayrıntılar
 - Kullanım limitin azaldığında veya oturum biterken önce `HANDOFF.md`'yi güncelle ve commit et; yeni büyük işe girme.
 - Bu dosya ve `HANDOFF.md` kısa ve güncel kalır; eski/yanlış bilgi düzeltilir veya silinir. Kişisel makine yolları/araçları repoya girmez.
 - Yazışmalarda ve promptlara cevap verirken cevapları kısa tut; açık ve net ol. Detaya ve açıklamaya ancak kullanıcı isterse gir.
-- Model/araç rolleri: Claude Opus orkestratör ve son karar; Fable yalnızca planlama. Kodlama, review ve görsel üretimi Codex ve Antigravity (Gemini) ile; review'u kodu yazmayan ajan yapar. OpenCode kullanılmaz. Güncel model adları: dev-playbook `global/CLAUDE.md`.
+- Model/araç rolleri: Claude Opus orkestratör ve son karar; Fable yalnızca planlama. Kodlama, review ve görsel üretimi Codex ve Antigravity (Gemini) ile; review'u kodu yazmayan ajan yapar. OpenCode kullanılmaz. Güncel model adları: dev-playbook `global/AGENTS.md`.
 - Geliştirme T3 Code ile: kodlama `delegate_task` ile Codex/Antigravity'ye, her iş ayrı worktree (`wip/<konu>`), kendi portu ve test DB'siyle; script'ler repo kökündeki `t3.json`'da. Akış: yerel test → PR → `dev` (preview) → `main` (prod). Ajanlar merge etmez; merge kararı repo sahibinde.
